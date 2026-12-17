@@ -1,6 +1,6 @@
 # Merhaba, ben Yunus Emre Nakkaş 👋
 
-Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Makine Öğrenmesi**, **LLM / RAG tabanlı yapay zeka uygulamaları** geliştiriyorum.
+Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Makine Öğrenmesi**, **LLM / RAG tabanlı yapay zeka uygulamaları** ve **C# / .NET** ile masaüstü uygulamaları geliştiriyorum.
 
 🌐 **Web:** [yunusemrenakkas.com](https://yunusemrenakkas.com)
 
