@@ -12,6 +12,7 @@ Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Maki
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -21,6 +22,9 @@ Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Maki
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -30,6 +34,9 @@ Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Maki
 ---
 
 ## 🚀 Öne Çıkan Projelerim
+
+### 🏆 Öne Çıkan: EduLife
+- **[EduLife](https://github.com/YunusNakkas/edulife)** — Gerçek hayat mekânlarında 3D, çok oyunculu İngilizce öğrenme platformu. 36 saatlik "Yapay Zekâ ile Eğitimde Eşitlik" hackathonu için takım olarak geliştirildi: A1–C2 seviye testi, uyarlanabilir görevler, yapay zekâ mentoru, sesli İngilizce sohbet ve erişilebilirlik modları (`React`, `TypeScript`, `three.js`, `Firebase`, `OpenRouter`, `ElevenLabs`).
 
 ### 🤖 Yapay Zeka, LLM & RAG
 - **[akilli-akademik-asistan](https://github.com/YunusNakkas/akilli-akademik-asistan)** — RAG tabanlı, çok formatlı belge sorgulama platformu (`FastAPI`, `ChromaDB`, `Gemini`, `LangChain`).
