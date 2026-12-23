@@ -35,8 +35,11 @@ Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Maki
 
 ## 🚀 Öne Çıkan Projelerim
 
-### 🤖 Yapay Zeka, LLM & RAG
+### 🏆 Öne Çıkan: EduLife
 - **[EduLife](https://github.com/YunusNakkas/edulife)** — Gerçek hayat mekânlarında 3D, çok oyunculu İngilizce öğrenme platformu. 36 saatlik "Yapay Zekâ ile Eğitimde Eşitlik" hackathonu için takım olarak geliştirildi: A1–C2 seviye testi, uyarlanabilir görevler, yapay zekâ mentoru, sesli İngilizce sohbet ve erişilebilirlik modları (`React`, `TypeScript`, `three.js`, `Firebase`, `OpenRouter`, `ElevenLabs`).
+
+### 🤖 Yapay Zeka, LLM & RAG
+- **[EduLife](https://github.com/YunusNakkas/edulife)** — LLM tabanlı yapay zekâ mentoru, sesli İngilizce sohbet ve embedding ile anlam kontrolü içeren 3D öğrenme platformu (`OpenRouter`, `ElevenLabs`, `Bilge-embedding`).
 - **[akilli-akademik-asistan](https://github.com/YunusNakkas/akilli-akademik-asistan)** — RAG tabanlı, çok formatlı belge sorgulama platformu (`FastAPI`, `ChromaDB`, `Gemini`, `LangChain`).
 - **[eduai](https://github.com/YunusNakkas/eduai)** — Yapay zeka destekli öğrenci performans analizi (`Python`, `scikit-learn`, `LLM`).
 - **[Text-to-SQL-AI](https://github.com/YunusNakkas/Text-to-SQL-AI)** — Doğal dil girdilerinden SQL sorgusu üreten yapay zeka arayüzü.
