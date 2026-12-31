@@ -53,6 +53,7 @@ Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Maki
 - **[Opencv_yuz_tanima](https://github.com/YunusNakkas/Opencv_yuz_tanima)** — OpenCV ile yüz tanıma uygulaması (`C#`, `OpenCV`).
 
 ### 💻 Masaüstü, Mobil & Otomasyon
+- **[Boya Otomasyon Sistemi](https://github.com/YunusNakkas/ntp-boya-otomasyon-sistemi)** — Araç ve boya koduna göre karışım gramajlarını örnek formüllerle hesaplayan; stok, müşteri ve satış takibi yapan, ML.NET (K-Means) ile fotoğraftan renk bulan Windows uygulaması (`C#`, `.NET 10`, `Windows Forms`, `DevExpress`, `SQLite`, `ML.NET`).
 - **[YMH219-Translator](https://github.com/YunusNakkas/YMH219-Translator)** — Çok dilli sözlük ve çeviri uygulaması (`C#`, `.NET 10`, `Windows Forms`, `MyMemory API`).
 - **[fisly](https://github.com/YunusNakkas/fisly)** — Mobil uygulama projesi (`Dart` / `Flutter`).
 - **[x-telegram-bot](https://github.com/YunusNakkas/x-telegram-bot)** — X (Twitter) hesaplarını takip edip yeni paylaşımları Telegram'a bildiren bot (`Python`).
@@ -65,6 +66,6 @@ Yazılım Mühendisliği öğrencisi ve geliştiriciyim. **Veri Bilimi**, **Maki
 ## 📈 GitHub İstatistikleri
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YunusNakkas&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YunusNakkas&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
 </p>
